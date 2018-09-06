@@ -1,0 +1,3 @@
+docker-compose up
+
+builds all the images at once...
