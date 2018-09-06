@@ -1,3 +1,6 @@
-Paper about path planning with UAVs based on risks
+Papers: 
+Path planning with UAVs based on risks
 http://www.seas.ucla.edu/coopcontrol/papers/02cn04.pdf
 
+Path planning with UAVS based on stability of connection
+https://hal-univ-paris13.archives-ouvertes.fr/hal-01415634/file/WD2016_HAL.pdf
