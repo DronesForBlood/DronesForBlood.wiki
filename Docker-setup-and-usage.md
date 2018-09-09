@@ -1,11 +1,11 @@
 # Install Docker and Docker-compose
 To use docker you need to install docker by following instructions here: https://docs.docker.com/install/linux/docker-ce/ubuntu/  
 
-Remember to add your user to docker group after install by running:  
+Remember to add your user to docker group after install by running the following command with your username.
 ```
 sudo usermod -aG docker $USER
 ```  
-With your username. Afterwards you need to log out and in to be able to run docker commands. 
+Afterwards you need to log out and in to be able to run docker commands. 
 
 Then install docker-compose by running the following lines:
 ```
