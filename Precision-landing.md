@@ -16,11 +16,11 @@ Firstly ultra wide band navigation was looked into, because it is a navigation s
 ## Vision based system
 
 Using Henrik Midtiby's MarkerLocator with a Raspberry Pi 3+ and a Raspberry camera and a 80cm wide target we would be able to precisely locate the marker and its orientation from pretty high. According to Henrik's tests and my calculations we would be able to see it from : 
-205m using a raw 8Mpxl of the camera 
-67m using the 1080p/30fps video feed from the camera 
-45m using the 720p/60fps video feed from the camera 
-22.5m in 360p 
-11.25m in 180p
+- 205m using a raw 8Mpxl of the camera 
+- 67m using the 1080p/30fps video feed from the camera 
+- 45m using the 720p/60fps video feed from the camera 
+- 22.5m in 360p 
+- 11.25m in 180p
 
 These could be adjusted depending on the altitude and the processing speed (high definition at high altitude and low def at low altitude).
 
