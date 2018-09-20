@@ -1,0 +1,1 @@
+Pictures of white board here : https://drive.google.com/drive/folders/1zGKyttQ36yTrK6qq5X8TIKGj73xzrifO?usp=sharing
