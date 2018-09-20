@@ -18,7 +18,7 @@ cat "source /usr/local/bin/virtualenvwrapper.sh" > .bashrc
 
 In order to create a new virtual environment for Python3, the following command is used:
 
-`mkvirtualenv -p python3 <environment-name>`
+`mkvirtualenv -p python3.7 <environment-name>`
 
 After creating it, the user will automatically be inside the environment. For getting out of it, it's only necessary to write the command `deactivate` in the command line. For entering an already existing one, the command `workon <environment-name>` needs to be used. The reference guide introduces and explains many other useful commands for managing the environments.
 
