@@ -16,3 +16,11 @@ Pictures of white board here : https://drive.google.com/drive/folders/1zGKyttQ36
 **MavLink > GCS**
 * 1
 * 2
+
+**GCS > UI**
+* 1
+* 2
+
+**UI > GCS**
+* 1
+* 2
