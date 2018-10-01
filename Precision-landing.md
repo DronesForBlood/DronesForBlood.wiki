@@ -32,5 +32,7 @@ Using LEDs would make it still reliable by night. Fog and rain could be problema
 
 One of the main issues would be that nothing big could be sitting on the marker. The best advantage would be that the detection of position and orientation would be more precise than the IR lock and from a greater distance. We still don't know if the PixHawk and the drone platform are themselves precise enough to use this gain in precision.
 
-### IRLock
-
+# IRLock
+## Setup
+The IRlock and target estimator has to be enabled upon startup, which is done by adding a folder /etc which contains extras.txt, these files can just be added anywhere on the SD-card 
+ 
