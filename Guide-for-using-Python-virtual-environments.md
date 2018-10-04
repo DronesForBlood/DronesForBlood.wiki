@@ -2,7 +2,7 @@ There are different libraries implementing virtual environments for Python. The 
 
 ## Installing and setting up the tool
 
-The tool is installed using pip, and some neccesary environment variables are set:
+The tool is installed using pip, and some neccesary environment variables have to be set:
 
 ```bash
 sudo pip3 install virtualenvwrapper
@@ -57,5 +57,14 @@ For creating the requirements.txt file, writing in it all of the installed packa
 `
 pip3 freeze > /<project-path>/requirements.txt 
 `
+
+## Troubleshooting
+
+* In some systems, after installing the application, when the _virtualenvwrapper.sh_ file is sourced for the first time, it raises an error stating that the virtualenvs folder is not found. In that case, create the corresponding folder in the <home> folder:
+
+    `
+    mkdir ~/.virtualenvs
+    `
+
 
 
