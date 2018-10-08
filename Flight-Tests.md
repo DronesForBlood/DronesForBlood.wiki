@@ -1,5 +1,5 @@
 ##  8/10 - MavLink + SF10/A 
-Attempts: 5
+Attempts: 9
 
 Results
 1. MavLink protocol tested, arming, mission upload verified. 
