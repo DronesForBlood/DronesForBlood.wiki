@@ -1,0 +1,1 @@
+https://diydrones.com/profiles/blogs/pixhawk-and-apm-power-consumption 
