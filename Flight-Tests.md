@@ -3,7 +3,7 @@ Attempts: 5
 
 Results
 1. MavLink protocol tested, arming, mission upload verified. 
-2. SF10/A 
+2. SF10/A Reasonable readings. No further testing done. 
 3. Drone hovers above takeoff, never starting to fly mission route. 
    - Fixed by adding auto_continue parameter to waypoint.
 4. Behaviour when new mission is uploaded
