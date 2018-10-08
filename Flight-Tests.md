@@ -6,6 +6,9 @@ Results
 2. SF10/A 
 3. Drone hovers above takeoff, never starting to fly mission route. 
    - Fixed by adding auto_continue parameter to waypoint.
+4. Behaviour when new mission is uploaded
+   - When mission is cleared, drone will loiter. 
+   - When new mission is uploaded without clearing old, drone will start new mission without stop. 
 
 Crashes 
 1. Crashed due to killswitch going from low to high, while a mission was armed/started. 
