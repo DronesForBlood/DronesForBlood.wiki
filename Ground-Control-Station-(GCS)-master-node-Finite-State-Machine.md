@@ -22,7 +22,7 @@
 * comm_ok (bool): Indicates that the communication with the drone is ok
 * on_air: UNUSED
 * new_waypoint: Indicates that a new waypoint has been received from the path planner
-* new_path: UNUSED
+* new_path (bool): Indicates that the path planner has started the calculation of a new path
 * max_lowbatt_distance (float): Maximum distance that the drone can cover after entering low battery mode, in meters
 * new_waypoint_distance (float): Maximum distance for considering that the drone has reached the current waypoint, in meters
 * dest_reached_distance (float): Maximum distance for considering that the drone has reached the destination and can start the landing, in meters
