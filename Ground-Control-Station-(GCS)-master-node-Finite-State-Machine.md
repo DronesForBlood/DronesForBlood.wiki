@@ -1,7 +1,7 @@
 
 # States
 
-* START: Void state for starting execution. It waits until interface
+* START: Void state for starting execution. It waits until the user link reports the request of a new operation (Through the bool _new_operation_)
 
 
 # Output signals / flags
@@ -28,12 +28,14 @@
 * comm_ok (bool): Indicates that the communication with the drone is ok
 * on_air: UNUSED
 * new_waypoint: Indicates that a new waypoint has been received from the path planner
-* new_path (bool): Indicates that the path planner has started the calculation of a new path. It works as an acknowledge from the path planner. It is set to true when the subscriber receives the flag, and to false when the FSM processes it.
+* new_operation (bool): Indicates that the user link is requesting a new operation. It is set to true when the subscriber receives the flag, and to false when the FSM processes it.
 * max_lowbatt_distance (float): Maximum distance that the drone can cover after entering low battery mode, in meters
 * new_waypoint_distance (float): Maximum distance for considering that the drone has reached the current waypoint, in meters
 * dest_reached_distance (float): Maximum distance for considering that the drone has reached the destination and can start the landing, in meters
 
+# Pending modifications to be done
 
+* If the subscriber receives a request of a new operation, it has to deny it if the drone is not in the START state --> It can't set the new_operation flag to True
 
 
 
