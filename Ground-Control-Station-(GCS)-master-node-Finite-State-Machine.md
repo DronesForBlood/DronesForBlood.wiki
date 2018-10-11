@@ -1,0 +1,37 @@
+# Output signals / flags
+
+* ARM: Indicates that the drone has to be armed
+* TAKE_OFF: Indicates that the drone shall start the take-off operation
+* LAND: Indicates that the drone shall start the land operation
+* FLY: Indicates that the drone is in normal flight situation
+* CALCULATE_PATH: Indicates that the path planner shall calculate a new path
+* EMERGENCY_LANDING: Indicates that the drone shall do an emergency landing
+* WAYPOINT_REACHED: Indicates that the current waypoing has been reached
+
+# Input variables
+
+* height (float): Altitude of the drone, in meters
+* position (list[float, float]): X and Y coordinates of the position of the drone
+* destination (list[float, float]): X and Y coordinates of the destination point
+* next_waypoint (list[float, float]): X and Y coordinates of the next waypoint in the drone route
+* distance_to_station (float): Distance to the closest docking station, in meters
+* ready
+* armed
+* acknowledge (bool): Indicates that the drone correctly received the last command
+* batt_ok (bool): Indicates that the battery level is high enough for keep performing a normal flight
+* comm_ok (bool): Indicates that the communication with the drone is ok
+* on_air: UNUSED
+* new_waypoint: Indicates that a new waypoint has been received from the path planner
+* new_path: UNUSED
+* max_lowbatt_distance (float): Maximum distance that the drone can cover after entering low battery mode, in meters
+* new_waypoint_distance (float): Maximum distance for considering that the drone has reached the current waypoint, in meters
+* dest_reached_distance (float): Maximum distance for considering that the drone has reached the destination and can start the landing, in meters
+
+
+
+
+
+
+
+
+
