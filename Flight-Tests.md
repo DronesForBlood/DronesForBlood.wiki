@@ -12,3 +12,13 @@ Results
 
 Crashes 
 1. Crashed due to killswitch going from low to high, while a mission was armed/started. 
+
+## 25/10 - SF10/A + IRLock
+Attempts: 1
+
+Results
+1. 
+
+Crashes
+1. Crashed because of position drift due to poor signal in hangar.  
+
