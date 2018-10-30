@@ -1,0 +1,40 @@
+{
+  "menu": {
+    "item": "{{#levelRepeat}}  {{/levelRepeat}}* [{{{title}}}]({{{link}}})\n",
+    "category": "{{#levelRepeat}}  {{/levelRepeat}}* {{#link}}[{{{title}}}]({{{link}}}){{/link}}{{^link}}{{{title}}}{{/link}}\n{{{subitems}}}",
+    "category-1": "{{{subitems}}}\n"
+  },
+  "rules": {
+    "exclude": [],
+    "order": [
+      "Home.md",
+      "GCS.md",
+      "GCS: Setup.md",
+      "GCS: Master node Finite State Machine.md",
+      "GCS: Path-Planning.md",
+      "Telemetry.md",
+      "Telemetry: Mavlink-Interfaces-and-communitions.md",
+      "Telemetry: Mavlink-Lora-Message-definitions.md",
+      "Tests.md",
+      "Tests: Flight-Tests.md",
+      "Simulation.md",
+      "Simulation: ROS-with-Gazebo-Communication.md",
+      "Development.md",
+      "Development: Automatic-integration-tests.md",
+      "Development: Guide-to-Git-Flow.md",
+      "Development: Guide-for-using-Python-virtual-environments.md",
+      "Development: Install-newest-version-of-OpenCV.md",
+      "Outreach.md",
+      "Outreach: Roll-up.md",
+      "Misc.md",
+      "Misc: Precision-landing.md",
+      "Misc: Power-consumption.md",
+      "Misc: Docker-setup-and-usage.md"
+    ]
+  },
+  "separator": ":",
+  "linkTemplate": "./%s",
+  "menuFile": "_Sidebar.md",
+  "multilang": false,
+  "menuOnly": true
+}
