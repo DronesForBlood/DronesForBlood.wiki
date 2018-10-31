@@ -134,3 +134,16 @@
 |--|--|--|--|
 | enable | bool | -- | --|
 | target | mavlink_lora_set_position_target_local_ned | -- | --|
+
+## Mavlink_lora_msg (\Raw mavlink messages(bytes) sent over telemetry)
+| Field Name | Type | Units | Description |
+|--|--|--|--|
+| header | Header | -- | --|
+| payload_len | uint8 | -- | --|
+| seq | uint8 | -- | --|
+| sys_id | uint8 | -- | --|
+| comp_id | uint8 | -- | --|
+| msg_id | uint32 | -- | --|
+| payload | uint8[] | -- | --|
+| checksum | uint16 | -- | --|
+
