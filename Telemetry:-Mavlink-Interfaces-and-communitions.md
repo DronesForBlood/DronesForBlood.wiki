@@ -5,9 +5,7 @@
 | Publisher | mavlink_attitude | mavlink_lora_attitude | As received |
 | Publisher | mavlink_status   | mavlink_lora_status   | 1 hz |
 | Publisher | mavlink_statustext | mavlink_lora_statustext | As received |
-| Publisher | mavlink_attitude | mavlink_lora_attitude | As received |
-| Publisher | mavlink_attitude | mavlink_lora_attitude | As received |
-| Publisher | mavlink_attitude | mavlink_lora_attitude | As received |
+| Publisher | mavlink_rx | mavlink_lora_msg | As received |
 
 
 # Interface messages from Telemetry
@@ -29,5 +27,5 @@
 # Heartbeat - Required for keeping data-link out of failsafe
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing | Description |
 |--|--|--|--|--|
-| Publisher | mavlink_heartbeat | mavlink_lora_heartbeat | 1hz | Publish all heartbeats received from drone to GCS system |
-| Subscriber | mavlink_heartbeat | mavlink_lora_heartbeat | 1hz | Takes heartbeats from GCS master and transmit to drone, to ensure drone knows when datalink is valid |
+| Publisher | mavlink_heartbeat_rx | mavlink_lora_heartbeat | 1hz | Publish all heartbeats received from drone to GCS system |
+| Subscriber | mavlink_heartbeat_tx | mavlink_lora_heartbeat | 1hz | Takes heartbeats from GCS master and transmit to drone, to ensure drone knows when datalink is valid |
