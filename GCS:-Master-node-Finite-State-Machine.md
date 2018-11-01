@@ -30,6 +30,7 @@
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
 | Publisher| gcs_master/calculate_path | std_msgs.msg.Bool | -- |
+| Subscriber| pathplanner/mission_list | mavlink_lora.msg.mavlink_lora_mission_list | -- |
 
 
 # Output signals / flags
