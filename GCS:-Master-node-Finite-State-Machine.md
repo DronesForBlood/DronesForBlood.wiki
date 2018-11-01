@@ -4,6 +4,32 @@
 * START: Void state for starting execution. It waits until the user link reports the request of a new operation (Through the bool _new_operation_)
 
 
+# Publisher/Subscriber interfaces
+
+## Interface with mavlink
+
+| Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
+|--|--|--|--|
+| Publisher | mavlink_heartbeat_tx | mavlink_lora_heartbeat | 2 Hz |
+| Subscriber | mavlink_heartbeat_rx | mavlink_lora_heartbeat | < 0.5 Hz |
+| Publisher| mavlink_interface/command/arm_disarm | std_msgs.msg.Bool | -- |
+| Publisher| mavlink_interface/command/takeoff | mavlink_lora.msg.mavlink_lora_command_takeoff | -- |
+
+
+## Interface with dronelink
+
+| Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
+|--|--|--|--|
+| Subscriber | dronelink/start   | std_msgs.msg.Bool   | -- |
+
+
+## Interface with pathplanner
+
+| Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
+|--|--|--|--|
+| Publisher| gcs_master/calculate_path | std_msgs.msg.Bool | -- |
+
+
 # Output signals / flags
 
 * ARM: Indicates that the drone has to be armed
