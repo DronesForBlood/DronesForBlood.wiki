@@ -15,6 +15,7 @@
 | Subscriber | mavlink_interface/command/ack | mavlink_lora.msg.mavlink_lora_command_ack | -- |
 | Publisher| mavlink_interface/command/arm_disarm | std_msgs.msg.Bool | -- |
 | Publisher| mavlink_interface/command/takeoff | mavlink_lora.msg.mavlink_lora_command_takeoff | -- |
+| Subscriber | mavlink_pos | mavlink_lora.msg.mavlink_lora_pos | 10 Hz |
 
 
 ## Interface with dronelink
