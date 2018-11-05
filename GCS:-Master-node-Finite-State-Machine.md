@@ -2,6 +2,12 @@
 # States
 
 * START: Void state for starting execution. It waits until the user link reports the request of a new operation (Through the bool _new_operation_)
+* ARM
+* TAKING OFF:
+* FLYING
+* CALCULATE PATH
+* UPLOAD MISSION
+* LANDING
 
 
 # Publisher/Subscriber interfaces
@@ -16,7 +22,9 @@
 | Publisher| mavlink_interface/command/arm_disarm | std_msgs.msg.Bool | -- |
 | Publisher| mavlink_interface/command/takeoff | mavlink_lora.msg.mavlink_lora_command_takeoff | -- |
 | Subscriber | mavlink_pos | mavlink_lora.msg.mavlink_lora_pos | 10 Hz |
-
+| Subscriber | mavlink_interface/mission/current | std_msgs.msg.UInt16 | ?? |
+| Publisher| mavlink_interface/command/land | mavlink_lora.msg.mavlink_lora_command_land | -- |
+| Publisher| mavlink_interface/mission/mavlink_upload_mission | mavlink_lora.msg.mavlink_lora_mission_list | -- |
 
 ## Interface with dronelink
 
