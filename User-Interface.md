@@ -8,3 +8,5 @@ You might need to install rosbridge_server before starting. Use command: _sudo a
 
 The Google Map doesn't work and probably won't be fixed. The API is no longer free. 
 
+Help: 
+http://wiki.ros.org/roslibjs/Tutorials/BasicRosFunctionality
