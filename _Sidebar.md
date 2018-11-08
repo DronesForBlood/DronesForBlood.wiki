@@ -3,6 +3,7 @@
     * [Setup](https://github.com/DronesForBlood/DronesForBlood/wiki/GCS%3A-Setup)
     * [Master node Finite State Machine](https://github.com/DronesForBlood/DronesForBlood/wiki/GCS%3A-Master-node-Finite-State-Machine)
     * [Path Planning](https://github.com/DronesForBlood/DronesForBlood/wiki/GCS%3A-Path-Planning)
+  * [User Interface](https://github.com/DronesForBlood/DronesForBlood/wiki/User-Interface)
   * [Telemetry](https://github.com/DronesForBlood/DronesForBlood/wiki/Telemetry)
     * [Mavlink Interfaces and communitions](https://github.com/DronesForBlood/DronesForBlood/wiki/Telemetry%3A-Mavlink-Interfaces-and-communitions)
     * [Mavlink Lora Message definitions](https://github.com/DronesForBlood/DronesForBlood/wiki/Telemetry%3A-Mavlink-Lora-Message-definitions)
