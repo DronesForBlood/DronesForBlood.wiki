@@ -17,10 +17,8 @@ Pictures of white board here : https://drive.google.com/drive/folders/1zGKyttQ36
 * 1
 * 2
 
-**GCS > UI**
-* 1
-* 2
+**GCS -> UI**
+* None
 
-**UI > GCS**
-* 1
-* 2
+**UI -> GCS**
+* New route submitted - "/pathplanner/path", MultiFloatArray, [startLat, startLng, endLat, endLng]
