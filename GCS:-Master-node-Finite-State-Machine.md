@@ -10,6 +10,8 @@
 * LANDING
 
 
+![States diagram](https://github.com/DronesForBlood/DronesForBlood/blob/gcs_master/resources/states_diagram.png)
+
 # Publisher/Subscriber interfaces
 
 ## Interface with mavlink
