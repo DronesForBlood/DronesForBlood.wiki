@@ -31,6 +31,7 @@
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
 | Subscriber | dronelink/start   | std_msgs.msg.Bool   | -- |
+| Subscriber | dronelink/destination   | geometry_msgs.msg.Point  | -- |
 
 
 ## Interface with pathplanner
