@@ -1,16 +1,17 @@
 
 # States
 
-* START: Void state for starting execution. It waits until the user link reports the request of a new operation (Through the bool _new_operation_)
-* ARM
-* TAKING OFF:
-* FLYING
-* CALCULATE PATH
-* UPLOAD MISSION
-* LANDING
+* **START:** Void state for starting execution. It waits until the user link reports the request of a new operation (Through the bool _new_mission_). It also checks that the communication with the drone and the battery level are ok before evolving to the next state. In this state is also checked that the drone is disarmed, and if not it is commanded to disarm.
+* **ARM && CALC_PATH:** Commands to the drone to arm and take off, and it sends as well the command to the path planner to calculate a new path. Once the acknowledges of those 3 commands are received, it evolves to the TAKE OFF state
+* **TAKE OFF:** Waits until the drone reaches the specified altitude. Then, it evolves to the FLY state
+* **FLY:** Central state of the FSM, which evolves to 4 different states depending on the conditions. If the communication with the drone is lost, it evolves to the RECOVER COMM state. If a new waypoint is reached, or the battery level is low, it evolves to the CALCULATE PATH state. If the path planner indicates that it has calculated a new path, it evolves to the UPLOAD MISSION state. If the drone reaches the destination waypoint, it evolves to the LAND state.
+* **CALCULATE PATH:** In this state, a flag is sent to the pathplanner. The flag indicates  that it has to generate a new path and send it to the GCS master. When this occurs, the FSM evolves to the UPLOAD MISSION state.
+* **UPLOAD MISSION:** The shortened version of the current mission is uploaded to the drone. It is up to the user how many elements will be contained in the mission, although by default is 4. When the mission upload is acknowledged, the FSM evolves to the START MISSION state
+* **START MISSION:** Sends the start mission command to the drone, and waits until it is acknowledged. When this happens, the FSM evolves to the FLY state
+* **LAND:** Commands the drone to land. When the relative altitude is below a specific threshold e.g. 0.01[m], the FSM evolves to the START state. 
 
 
-![States diagram](https://github.com/DronesForBlood/DronesForBlood/blob/gcs_master/resources/states_diagram.png)
+![States diagram](https://github.com/DronesForBlood/DronesForBlood/blob/develop/resources/states_diagram.png)
 
 # Publisher/Subscriber interfaces
 
