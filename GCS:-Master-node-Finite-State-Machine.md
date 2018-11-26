@@ -30,7 +30,7 @@
 | Publisher| mavlink_interface/command/land | mavlink_lora.msg.mavlink_lora_command_land | -- |
 | Publisher| mavlink_interface/mission/mavlink_upload_mission | mavlink_lora.msg.mavlink_lora_mission_list | -- |
 
-## Interface with dronelink
+## Interface with UserLink
 
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
@@ -54,6 +54,7 @@
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
 | Publisher| gcs_master/calculate_path | std_msgs.msg.Bool | -- |
+| Subscriber| pathplanner/is_ready | std_msgs.msg.Bool | -- |
 | Subscriber| pathplanner/mission_list | mavlink_lora.msg.mavlink_lora_mission_list | -- |
 
 # Output signals / flags
