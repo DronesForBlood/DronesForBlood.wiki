@@ -38,13 +38,23 @@
 | Subscriber | dronelink/destination   | mavlink_lora.msg.mavlink_lora_pos  | -- |
 
 
+## Interface with UTM
+
+| Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
+|--|--|--|--|
+| Publisher | utm/fetch_tracking_data | utm.msg.utm_tracking_data | 1 Hz |
+| Publisher | utm/fetch_no_flight_areas | utm.msg.utm_no_flight_area | -- |
+| Publisher | utm/fetch_no_flight_circles | utm.msg.utm_no_flight_circle | -- |
+| Subscriber | utm/add_tracking_data | utm.msg.utm_tracking_data | -- |
+| Subscriber | utm/request_no_flight_zones | std_msgs.msg.Bool | -- |
+
+
 ## Interface with pathplanner
 
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
 | Publisher| gcs_master/calculate_path | std_msgs.msg.Bool | -- |
 | Subscriber| pathplanner/mission_list | mavlink_lora.msg.mavlink_lora_mission_list | -- |
-
 
 # Output signals / flags
 
