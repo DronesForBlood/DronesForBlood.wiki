@@ -46,3 +46,38 @@ GCS didn't disarm drone on landing and drone took off immediately after touchdow
 
 8. Manual flight to get data for calibrating hover-parameter to not drop height when flying faster.  
 
+
+## 28/11 - GCS Master with pathplanner and partial endurance test
+Attempts: 6
+Weather: few clouds, wind ~7m/s, gusts to ~13m/s
+
+Using the system:
+
+Flight 1:
+The drone took off and flew the mission as planned. During the flight, the communication was lost but got reestablished within seconds. The drone landed as planned using the GPS. When the drone was on the ground, the connection was lost and could not be reestablished.
+
+Flight 2:
+The drone took off and flew a short mission of 50 meters. Everything went as planned. When landing, the drone could not find the landing pad and therefore landed using the GPS about 1 meter from the target.
+
+
+Using a flight mission:
+
+Flight 3:
+The drone took off and flew the planned mission without any errors. When landing, the drone could not find the landing pad and therefore landed using the GPS about 1 meter from the target.
+
+Flight 4:
+The drone took off and flew the planned mission without any errors. When landing, the drone clearly found the landing pad and attempted to land on it. Due to heavy winds it was unable to land precisely, but was still within 30 centimeters of the target. Due to a mix of heavy winds and only placing two legs on the landing pad, the drone tipped shortly after touching the ground. The drone did not take any damage due to this.
+
+Flight 5:
+The drone took off but stopped at waypoint 2. It stayed at this waypoint and flew back to it even after being moved manually. It is not known why. The flight was aborted and the drone was landed manually. After this flight the drone refused to take off again for unkown reasons. This was temporarily fixed after connecting the USB to the drone, but the error returned soon after. 
+
+Flight 6:
+Same results as flight 5.
+
+Endurance test with flight missions. The voltage was recorded before/after each flight:
+Measured: 16.8, px4: 16,62
+Measured: 16.3, px4: 16,1
+Measured: 15.8, px4: 15.72
+Measured: 15.3, px4: 15.15   //Mission failed and it ended up loitering for some time before we flew it back. Took about 2-3 times the other flyings
+Measured: 15.1, px4: 14.97   //mission failed. same as before. flew it back manually. Counts as one flying
+
