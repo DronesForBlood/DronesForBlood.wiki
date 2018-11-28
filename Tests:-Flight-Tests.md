@@ -75,9 +75,14 @@ Flight 6:
 Same results as flight 5.
 
 Endurance test with flight missions. The voltage was recorded before/after each flight:
+
 Measured: 16.8, px4: 16,62
+
 Measured: 16.3, px4: 16,1
+
 Measured: 15.8, px4: 15.72
+
 Measured: 15.3, px4: 15.15   //Mission failed and it ended up loitering for some time before we flew it back. Took about 2-3 times the other flyings
+
 Measured: 15.1, px4: 14.97   //mission failed. same as before. flew it back manually. Counts as one flying
 
