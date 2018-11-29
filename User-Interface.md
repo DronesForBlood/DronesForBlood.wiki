@@ -1,6 +1,6 @@
 # How to launch the User Interface:
 You might need to install rosbridge_server before starting. Use command: `sudo apt-get install ros-(ROS VERSION)-rosbridge-suite`
-* Launch roscore
+* Launch `roscore`
 * If you want to test the connection use command: `rostopic echo /dronelink/start` to subscribe to messages. 
 * Launch `roslaunch rosbridge_server rosbridge_websocket.launch`
 * Open the main.html file in any browser. 
