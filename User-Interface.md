@@ -6,9 +6,6 @@ You might need to install rosbridge_server before starting. Use command: `sudo a
 * Open the main.html file in any browser. 
 * Send a message using the submit button. 
 
-The Google Map doesn't work and probably won't be fixed. The API is no longer free. 
-
-
 # Message protocol
 
 ## dronelink/start
