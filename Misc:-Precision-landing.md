@@ -41,7 +41,7 @@ check if Irlock is running using following the commands in QGC,  `Irlock info`
  and `Sf1xx test`
 
 
-##How IRlock works 
+## How IRlock works 
 
 Upon startup a driver is launched which reads the value which the IRlock camera is publishing, which are x and y coordinates of the beacon which the drone is trying to land on. These coordinates are read by px4 module called > landing_target_estimator 
 
