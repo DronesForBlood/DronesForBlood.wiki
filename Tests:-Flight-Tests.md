@@ -86,3 +86,6 @@ Measured: 15.3, px4: 15.15   //Mission failed and it ended up loitering for some
 
 Measured: 15.1, px4: 14.97   //mission failed. same as before. flew it back manually. Counts as one flying
 
+## 3/11 Complete system test
+Attemps: 1
+Flight 1: Drone completed takeoff to 50m, GCS_Master threw an exception. All motors were cut. Crash. 
