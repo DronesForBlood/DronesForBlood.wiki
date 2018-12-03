@@ -39,3 +39,16 @@ The IRlock and target estimator has to be enabled upon startup, which is done by
 ## Before starting a mission 
 check if Irlock is running using following the commands in QGC,  `Irlock info`
  and `Sf1xx test`
+
+
+##How IRlock works 
+
+Upon startup a driver is launched which reads the value which the IRlock camera is publishing, which are x and y coordinates of the beacon which the drone is trying to land on. These coordinates are read by px4 module called > landing_target_estimator 
+
+
+
+NTS: Line 675 in the `navigator` module, is where  precision landing is initiated. (https://github.com/PX4/Firmware/blob/master/src/modules/navigator/navigator_main.cpp) 
+
+NTS:` Landing_target_estimator` is module responsible for landing the drone on the target, using a Kalman filter to remove noise from the camera 
+
+https://github.com/PX4/Firmware/tree/master/src/modules/landing_target_estimator
