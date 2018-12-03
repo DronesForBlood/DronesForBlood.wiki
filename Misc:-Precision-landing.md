@@ -35,4 +35,6 @@ One of the main issues would be that nothing big could be sitting on the marker.
 # IRLock
 ## Setup
 The IRlock and target estimator has to be enabled upon startup, which is done by adding a folder /etc which contains extras.txt, these files can just be added anywhere on the SD-card 
- 
+
+## Before starting a mission check if Irlock is running using following the commands in QGC,  `Irlock info`
+ and `Sf1xx test`
