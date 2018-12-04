@@ -43,19 +43,35 @@
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
 | Publisher | utm/fetch_tracking_data | utm.msg.utm_tracking_data | 1 Hz |
+| Publisher | utm/number_of_zones | std_msgs.msg.Int64 | 1 Hz |
 | Publisher | utm/fetch_no_flight_areas | utm.msg.utm_no_flight_area | -- |
 | Publisher | utm/fetch_no_flight_circles | utm.msg.utm_no_flight_circle | -- |
+| Publisher | utm/utm_is_up | std_msgs.msg.Bool | -- |
+| Publisher | utm/fetch_rally_points | utm.msg.utm_rally_point_list | -- |
 | Subscriber | utm/add_tracking_data | utm.msg.utm_tracking_data | -- |
 | Subscriber | utm/request_no_flight_zones | std_msgs.msg.Bool | -- |
+| Subscriber | utm/request_utm_is_up | std_msgs.msg.Bool | -- |
+| Subscriber | utm/request_rally_points | std_msgs.msg.Bool | -- |
 
 
 ## Interface with pathplanner
 
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
-| Publisher| gcs_master/calculate_path | std_msgs.msg.Bool | -- |
-| Subscriber| pathplanner/is_ready | std_msgs.msg.Bool | -- |
-| Subscriber| pathplanner/mission_list | mavlink_lora.msg.mavlink_lora_mission_list | -- |
+| Publisher| pathplanner/mission_list | mavlink_lora.msg.mavlink_lora_mission_list | -- |
+| Publisher| utm/request_no_flight_zones | std_msgs.msg.Bool | -- |
+| Publisher| pathplanner/is_ready | std_msgs.msg.Bool | -- |
+| Publisher| pathplanner/emergency | std_msgs.msg.Bool | -- |
+| Publisher| pathplanner/blocked_goal | pathplanner.msg.blocked_goal | -- |
+| Publisher| utm/request_rally_points | std_msgs.msg.Bool | -- |
+| Subscriber| mavlink_pos | mavlink_lora.msg.mavlink_lora_mission_list | -- |
+| Subscriber| gcs_master/calculate_path | std_msgs.msg.Bool | -- |
+| Subscriber| utm/number_of_zones | std_msgs.msg.Int64 | -- |
+| Subscriber| utm/fetch_no_flight_circles | utm.msg.utm_no_flight_circle | -- |
+| Subscriber| utm/fetch_no_flight_areas | utm.msg.utm_no_flight_area | -- |
+| Subscriber| utm/fetch_tracking_data | utm.msg.utm_tracking_data | -- |
+| Subscriber| utm/fetch_rally_points | utm.msg.utm_rally_point_list | -- |
+| Subscriber| pathplanner/get_is_ready | mavlink_lora.msg.mavlink_lora_pos | -- |
 
 # Output signals / flags
 
