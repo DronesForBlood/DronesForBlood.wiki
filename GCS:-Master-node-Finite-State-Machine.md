@@ -34,6 +34,7 @@
 
 | Publisher or Subscriber | Topic | Msg Format | Rate of publishing |
 |--|--|--|--|
+| Subscriber | gcs_master/destination_ack   | std_msgs.msg.Bool  | -- |
 | Subscriber | dronelink/start   | std_msgs.msg.Int16MultiArray   | -- |
 | Subscriber | dronelink/destination   | mavlink_lora.msg.mavlink_lora_pos  | -- |
 
