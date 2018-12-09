@@ -89,3 +89,17 @@ Measured: 15.1, px4: 14.97   //mission failed. same as before. flew it back manu
 ## 3/11 Complete system test
 Attemps: 1
 Flight 1: Drone completed takeoff to 50m, GCS_Master threw an exception. All motors were cut. Crash. 
+
+## 7/12 Complete system test
+Attempts: 2
+Flight 1: Drone took off to 20m. Flew to destination and landed as expected. Lost telemetry on landing so flight was aborted and drone was kill-switched and moved by hand to find a location with telemtry. The drone was not disarmed, which none noticed, and was what caused the incident in flight 2.
+
+Flight 2: Unknowingly drone was still armed and in mission mode, but with kill-switch on. Drone was placed on takeoff point and made ready for takeoff. None confirmed disarm status before call for kill-switch to be taken off. Drone immediately flew off, nearly hitting a crew. As soon as the drone flew off unexpected the kill-switch was reengaged and drone fell to the ground and crashed. 1 propeller was bent, and the top-plate was broken.  
+
+SOP was updated to ensure never to disengage kill-switch before a test-flight unless the drone is disarmed. Code was updated so it always clear current missions, before it can arm the drone, to ensure it doesn't tries to fly old missions. 
+
+## 9/12 Complete system test
+Attempts: 2
+Flight 1: Drone took off as expected, completed the mission and landed as expected. Lost telemetry as landed and couldn't regain it. Drone was manually collected. 
+
+Flight 2: Drone took off and flew to destination as expected. When starting to land at destination drone aborted and started to fly back towards home position. Pilot took manual control, but drone seemed unstable. Looked like the GCS master was fighting to get control back over drone and put it in mission mode. GCS master was shutdown, and pilot flew drone safely back and landed in stabilized mode. 
