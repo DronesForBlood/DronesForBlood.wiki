@@ -99,7 +99,7 @@ Flight 2: Unknowingly drone was still armed and in mission mode, but with kill-s
 SOP was updated to ensure never to disengage kill-switch before a test-flight unless the drone is disarmed. Code was updated so it always clear current missions, before it can arm the drone, to ensure it doesn't tries to fly old missions. 
 
 ## 9/12 Complete system test
-Attempts: 2
+Attempts: 2  
 Flight 1: Drone took off as expected, completed the mission and landed as expected. Lost telemetry as landed and couldn't regain it. Drone was manually collected. 
-
+  
 Flight 2: Drone took off and flew to destination as expected. When starting to land at destination drone aborted and started to fly back towards home position. Pilot took manual control, but drone seemed unstable. Looked like the GCS master was fighting to get control back over drone and put it in mission mode. GCS master was shutdown, and pilot flew drone safely back and landed in stabilized mode. 
