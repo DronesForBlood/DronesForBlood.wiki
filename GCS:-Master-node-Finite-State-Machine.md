@@ -12,7 +12,7 @@
 * **LAND:** Commands the drone to land. When the relative altitude is below a specific threshold e.g. 0.01[m], the FSM evolves to the START state. 
 
 
-![States diagram](https://github.com/DronesForBlood/DronesForBlood/blob/develop/resources/states_diagram.png)
+![States diagram](https://github.com/DronesForBlood/DronesForBlood/blob/master/Documents/states_diagram.png)
 
 # Publisher/Subscriber interfaces
 
